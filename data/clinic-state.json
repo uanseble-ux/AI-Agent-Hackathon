@@ -1,0 +1,193 @@
+{
+  "settings": {
+    "slotCapacity": 4,
+    "slotInterval": 30,
+    "clinicOpenHour": 9,
+    "clinicCloseHour": 17,
+    "averageMinutes": 12
+  },
+  "queueCounter": 106,
+  "appointmentCounter": 117,
+  "services": [
+    {
+      "id": "general",
+      "name": "General Consultation",
+      "duration": 18,
+      "department": "General Medicine"
+    },
+    {
+      "id": "dental",
+      "name": "Dental Check-up",
+      "duration": 22,
+      "department": "Dental"
+    },
+    {
+      "id": "pediatric",
+      "name": "Pediatric Care",
+      "duration": 20,
+      "department": "Pediatrics"
+    },
+    {
+      "id": "cardio",
+      "name": "Cardiology Review",
+      "duration": 25,
+      "department": "Cardiology"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "dr-mira",
+      "name": "Dr. Mira Shah",
+      "specialty": "General Medicine"
+    },
+    {
+      "id": "dr-li",
+      "name": "Dr. Alan Li",
+      "specialty": "Dental"
+    },
+    {
+      "id": "dr-fern",
+      "name": "Dr. Fern Kline",
+      "specialty": "Pediatrics"
+    },
+    {
+      "id": "dr-santos",
+      "name": "Dr. Elias Santos",
+      "specialty": "Cardiology"
+    }
+  ],
+  "users": [
+    {
+      "id": "1779038515583",
+      "email": "uanseble@gmail.com",
+      "password": "Giovanny4243",
+      "name": "Giovanny",
+      "phone": "0129986357",
+      "createdAt": "2026-05-17T17:21:55.583Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1688000000000",
+      "appointmentId": "CF-0100",
+      "queueNumber": "A101",
+      "patientName": "Maya Patel",
+      "email": "maya.patel@example.com",
+      "phone": "555-0112",
+      "serviceId": "general",
+      "doctorId": "dr-mira",
+      "serviceName": "General Consultation",
+      "doctorName": "Dr. Mira Shah",
+      "scheduledAt": "2026-05-17T10:00:00.000Z",
+      "type": "appointment",
+      "status": "pending",
+      "createdAt": "2026-05-17T08:15:00.000Z"
+    },
+    {
+      "id": "1688000001000",
+      "appointmentId": "CF-0101",
+      "queueNumber": "A102",
+      "patientName": "Ethan Clarke",
+      "email": "ethan.clarke@example.com",
+      "phone": "555-0168",
+      "serviceId": "dental",
+      "doctorId": "dr-li",
+      "serviceName": "Dental Check-up",
+      "doctorName": "Dr. Alan Li",
+      "scheduledAt": "2026-05-17T10:30:00.000Z",
+      "type": "appointment",
+      "status": "pending",
+      "createdAt": "2026-05-17T08:30:00.000Z"
+    },
+    {
+      "id": "1688000002000",
+      "appointmentId": "CF-0102",
+      "queueNumber": "A103",
+      "patientName": "Juniper Lee",
+      "serviceId": "pediatric",
+      "serviceName": "Pediatric Care",
+      "type": "walkin",
+      "status": "pending",
+      "createdAt": "2026-05-17T09:05:00.000Z"
+    },
+    {
+      "id": "1688000003000",
+      "appointmentId": "CF-0103",
+      "queueNumber": "A104",
+      "patientName": "Noah Rivers",
+      "serviceId": "cardio",
+      "serviceName": "Cardiology Review",
+      "type": "walkin",
+      "status": "pending",
+      "createdAt": "2026-05-17T09:22:00.000Z"
+    },
+    {
+      "id": "1779038607193",
+      "appointmentId": "CF-0112",
+      "queueNumber": "A201",
+      "patientName": "Giovanny",
+      "serviceId": "general",
+      "serviceName": "General Consultation",
+      "type": "walkin",
+      "status": "pending",
+      "createdAt": "2026-05-17T17:23:27.193Z"
+    },
+    {
+      "id": "1779038663568",
+      "appointmentId": "CF-0113",
+      "queueNumber": "A202",
+      "patientName": "Giovanny",
+      "email": "uanseble@gmail.com",
+      "phone": "0129986357",
+      "serviceId": "general",
+      "doctorId": "dr-mira",
+      "serviceName": "General Consultation",
+      "doctorName": "Dr. Mira Shah",
+      "scheduledAt": "2026-05-17T11:00:00.000Z",
+      "type": "appointment",
+      "status": "pending",
+      "createdAt": "2026-05-17T17:24:23.568Z"
+    },
+    {
+      "id": "1779038808623",
+      "appointmentId": "CF-0114",
+      "queueNumber": "A203",
+      "patientName": "Giovanny",
+      "email": "uanseble@gmail.com",
+      "phone": "0129986357",
+      "serviceId": "dental",
+      "doctorId": "dr-li",
+      "serviceName": "Dental Check-up",
+      "doctorName": "Dr. Alan Li",
+      "scheduledAt": "2026-05-17T13:30:00.000Z",
+      "type": "appointment",
+      "status": "pending",
+      "createdAt": "2026-05-17T17:26:48.623Z"
+    },
+    {
+      "id": "1779201530758",
+      "appointmentId": "CF-0115",
+      "queueNumber": "A204",
+      "userId": "1779038515583",
+      "serviceId": "general",
+      "doctorId": "dr-mira",
+      "serviceName": "General Consultation",
+      "doctorName": "Dr. Mira Shah",
+      "scheduledAt": "2026-05-22T14:30:00.000Z",
+      "type": "appointment",
+      "status": "checked_in",
+      "createdAt": "2026-05-19T14:38:50.758Z"
+    },
+    {
+      "id": "1779204922920",
+      "appointmentId": "CF-0116",
+      "queueNumber": "A205",
+      "patientName": "gio",
+      "serviceId": "general",
+      "serviceName": "General Consultation",
+      "type": "walkin",
+      "status": "pending",
+      "createdAt": "2026-05-19T15:35:22.920Z"
+    }
+  ]
+}

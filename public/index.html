@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinic Queue</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Clinic Queue & Appointment</h1>
+      <p>Book online, get a QR code, or join the walk-in queue and see your wait estimate.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Pre-book Appointment</h2>
+        <form id="book-form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" required />
+
+          <label for="slot">Choose a time slot</label>
+          <select id="slot" name="slot" required></select>
+
+          <button type="submit">Book Appointment</button>
+        </form>
+        <div id="book-result" class="result"></div>
+      </div>
+
+      <div class="card">
+        <h2>Walk-in Queue</h2>
+        <form id="walkin-form">
+          <label for="walkin-name">Your name</label>
+          <input id="walkin-name" name="name" required />
+          <button type="submit">Join Walk-in Queue</button>
+        </form>
+        <div id="walkin-result" class="result"></div>
+      </div>
+
+      <div class="card full-width">
+        <h2>Current Clinic Status</h2>
+        <div class="status">
+          <div><strong>Walk-ins waiting:</strong> <span id="status-walkins">-</span></div>
+          <div><strong>Appointments waiting:</strong> <span id="status-prebooks">-</span></div>
+          <div><strong>Estimated total wait:</strong> <span id="status-wait">-</span> minutes</div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
